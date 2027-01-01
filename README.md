@@ -62,4 +62,4 @@ Built by [Ahmad Kiarash Minoo](https://kiarashminoo.com/). Read the [IIIF.Manife
 
 ## License
 
-This is a proof-of-concept repository, free to use.
+This repository is open source under the [MIT License](LICENSE).
